@@ -37,171 +37,138 @@ console.log(FullName);
 
 // ## Data Types
 // =======================================================
-// 1. Create variables of different types
-let myString = "Hello, Vishal"; // string
-let myNumber = 42; // number
-let myBoolean = true; // boolean
-let myNull = null; // null
-let myUndefined; // undefined
+let myString = "Hello, Vishal";
+let myNumber = 42;
+let myBoolean = true;
+let myNull = null;
+let myUndefined;
 
-// 2. Check the type of different variables using typeof
-console.log(typeof myString); // "string"
-console.log(typeof myNumber); // "number"
-console.log(typeof myBoolean); // "boolean"
-console.log(typeof myNull); // "object" (quirk in JS)
-console.log(typeof myUndefined); // "undefined"
+console.log(typeof myString);
+console.log(typeof myNumber);
+console.log(typeof myBoolean);
+console.log(typeof myNull);
+console.log(typeof myUndefined);
 
-// 3. Store your mobile number in a variable and check its type
 let myMobile = 9876543210;
-console.log(typeof myMobile); // "number"
+console.log(typeof myMobile);
 
-// 4. Create a variable with value null and check its type
 let emptyValue = null;
-console.log(typeof emptyValue); // "object" (again, JS quirk)
+console.log(typeof emptyValue);
 
-// 5. Create a bigint number and print it
 let bigNum = 123456789012345678901234567890n;
-console.log(bigNum); // prints the bigint
-console.log(typeof bigNum); // "bigint"
+console.log(bigNum);
+console.log(typeof bigNum);
 
 // ##Type Conversion & Coercion
 // =======================================================
-// 1. Convert the string "50" into a number
 let strNum = "50";
 let numVal = Number(strNum);
-console.log(numVal); // 50
-console.log(typeof numVal); // "number"
+console.log(numVal);
+console.log(typeof numVal);
 
-// 2. Convert the number 100 into a string
 let myNum = 100;
 let strVal = String(myNum);
-console.log(strVal); // "100"
-console.log(typeof strVal); // "string"
+console.log(strVal);
+console.log(typeof strVal);
 
-// 3. Convert "true" into a boolean
 let strBool = "true";
-let boolVal = strBool === "true"; // simple conversion
-console.log(boolVal); // true
-console.log(typeof boolVal); // "boolean"
+let boolVal = strBool === "true";
+console.log(boolVal);
+console.log(typeof boolVal);
 
-// 4. Check the output of expressions
-console.log("5" + 2); // "52"   (string concatenation)
-console.log("5" - 2); // 3      (string converted to number)
-console.log(true + 1); // 2      (true → 1, then 1+1)
+console.log("5" + 2);
+console.log("5" - 2);
+console.log(true + 1);
 
-// 5. Convert "123abc" into a number
 let invalidNum = "123abc";
 let converted = Number(invalidNum);
-console.log(converted); // NaN
-console.log(typeof converted); // "number" (NaN is still of type number)
+console.log(converted);
+console.log(typeof converted);
 
-// 6. Use parseInt() on "500px"
 let parsed = parseInt("500px");
-console.log(parsed); // 500
-console.log(typeof parsed); // "number"
+console.log(parsed);
+console.log(typeof parsed);
 
 // Operators
-// 1. Add two numbers and print the result
 let a = 10,
   b = 5;
-console.log(a + b); // 15
+console.log(a + b);
 
-// 2. Find the remainder when 25 is divided by 4
-console.log(25 % 4); // 1
+console.log(25 % 4);
 
-// 3. Find the square of a number using exponent operator
 let num = 6;
-console.log(num ** 2); // 36
+console.log(num ** 2);
 
-// 4. Increment a variable using ++
 let count = 10;
 count++;
-console.log(count); // 11
+console.log(count);
 
-// 5. Decrement a variable using --
 count--;
-console.log(count); // 10
+console.log(count);
 
-// 6. Use += operator to increase a variable by 20
 let score = 50;
 score += 20;
-console.log(score); // 70
+console.log(score);
 
-// 7. Compare two numbers using >, <, >=, <=
 let x = 8,
   y = 12;
-console.log(x > y); // false
-console.log(x < y); // true
-console.log(x >= 8); // true
-console.log(y <= 12); // true
+console.log(x > y);
+console.log(x < y);
+console.log(x >= 8);
+console.log(y <= 12);
 
-// 8. Check if two values are strictly equal using ===
-console.log(10 === 10); // true
-console.log(10 === "10"); // false
+console.log(10 === 10);
+console.log(10 === "10");
 
-// 9. Compare "10" and 10 using both == and ===
-console.log("10" == 10); // true  (type coercion)
-console.log("10" === 10); // false (strict check)
+console.log("10" == 10);
+console.log("10" === 10);
 
-// 10. Create two boolean variables and test &&, ||, and !
 let bool1 = true;
 let bool2 = false;
 
-console.log(bool1 && bool2); // false
-console.log(bool1 || bool2); // true
-console.log(!bool1); // false
-console.log(!bool2); // true
+console.log(bool1 && bool2);
+console.log(bool1 || bool2);
+console.log(!bool1);
+console.log(!bool2);
 
 // STRINGS
-// 1. Create a string and print its length
 let myStr = "Hello JavaScript";
-console.log(myStr.length); // 16
+console.log(myStr.length);
 
-// 2. Convert a string into uppercase
-console.log(myStr.toUpperCase()); // "HELLO JAVASCRIPT"
+console.log(myStr.toUpperCase());
 
-// 3. Convert a string into lowercase
-console.log(myStr.toLowerCase()); // "hello javascript"
+console.log(myStr.toLowerCase());
 
-// 4. Check if a string includes the word "JavaScript"
-console.log(myStr.includes("JavaScript")); // true
+console.log(myStr.includes("JavaScript"));
 
-// 5. Extract the word "World" from "Hello World"
 let greet = "Hello World";
-console.log(greet.slice(6)); // "World"
+console.log(greet.slice(6));
 
-// 6. Replace "apple" with "mango" in a sentence
 let sentence = "I like apple";
-console.log(sentence.replace("apple", "mango")); // "I like mango"
+console.log(sentence.replace("apple", "mango"));
 
-// 7. Split "HTML,CSS,JS" into an array
 let tech = "HTML,CSS,JS";
-console.log(tech.split(",")); // ["HTML", "CSS", "JS"]
+console.log(tech.split(","));
 
-// 8. Remove extra spaces from a string
 let messy = "   Trim me   ";
-console.log(messy.trim()); // "Trim me"
+console.log(messy.trim());
 
-// 9. Repeat the word "Hi" 5 times
-console.log("Hi".repeat(5)); // "HiHiHiHiHi"
+console.log("Hi".repeat(5));
 
-// 10. Print the first character of a string
-console.log(myStr.charAt(0)); // "H"
+console.log(myStr.charAt(0));
 
-// 11. Use template literals to print
 let name = "Vishal";
 let age = 25;
 console.log(`My name is ${name} and I am ${age} years old.`);
-// Output: My name is Vishal and I am 25 years old.
 
 // Numbers & Math
-console.log(Math.round(4.7)); // 5
-console.log(Math.sqrt(81)); // 9
-console.log(Math.max(10, 20, 5, 99)); // 99
-console.log(Math.floor(Math.random() * 10) + 1); // random 1–10
-console.log(parseInt("99.99")); // 99
-console.log(Number.isInteger(25)); // true
-console.log((3.141592).toFixed(2)); // "3.14"
+console.log(Math.round(4.7));
+console.log(Math.sqrt(81));
+console.log(Math.max(10, 20, 5, 99));
+console.log(Math.floor(Math.random() * 10) + 1);
+console.log(parseInt("99.99"));
+console.log(Number.isInteger(25));
+console.log((3.141592).toFixed(2));
 
 // Conditionals
 let num = -5;
@@ -218,12 +185,12 @@ else console.log("Not eligible");
 
 let a = 10,
   b = 20;
-console.log(a > b ? a : b); // largest of two
+console.log(a > b ? a : b);
 
 let x = 15,
   y = 25,
   z = 5;
-console.log(Math.max(x, y, z)); // largest of three
+console.log(Math.max(x, y, z));
 
 let year = 2024;
 if ((year % 4 === 0 && year % 100 !== 0) || year % 400 === 0)
@@ -299,13 +266,12 @@ if (username === "admin" && password === "1234")
 else console.log("Login failed");
 
 // Truthy & Falsy
-// Truthy & Falsy;
-console.log(Boolean("")); // false
-console.log(Boolean(0)); // false
-console.log(Boolean([])); // true
+console.log(Boolean(""));
+console.log(Boolean(0));
+console.log(Boolean([]));
 
 let value = "";
-console.log(value ? "Valid" : "Invalid"); // "Invalid"
+console.log(value ? "Valid" : "Invalid");
 
 // Ternary Operator
 let numCheck = 8;
@@ -319,7 +285,6 @@ let p = 15,
 console.log(p > q ? p : q);
 
 // Mixed Practice
-// Biodata
 let name = "Vishal",
   age = 25,
   city = "Delhi";
@@ -349,7 +314,7 @@ let total = s1 + s2 + s3 + s4 + s5;
 console.log("Total:", total, "Percentage:", total / 5);
 
 let units = 120;
-let bill = units * 5; // simple rate
+let bill = units * 5;
 console.log("Electricity Bill:", bill);
 
 let fname = "Vishal",
@@ -357,7 +322,7 @@ let fname = "Vishal",
 console.log("Username:", fname.toLowerCase() + birthYear);
 
 let str = "JavaScript";
-console.log(str.startsWith("J")); // true
+console.log(str.startsWith("J"));
 
 let sentence = "Count characters excluding spaces";
 console.log(sentence.replace(/\s/g, "").length);
@@ -419,12 +384,12 @@ let initials = fullName
   .split(" ")
   .map((w) => w[0].toUpperCase())
   .join("");
-console.log(initials); // "VK"
+console.log(initials);
 
 // Case-insensitive string comparison
 let sA = "Hello",
   sB = "hello";
-console.log(sA.toLowerCase() === sB.toLowerCase()); // true
+console.log(sA.toLowerCase() === sB.toLowerCase());
 
 // Simple login validation
 let u = "user",
